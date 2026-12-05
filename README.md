@@ -1,4 +1,4 @@
-<img width="4032" height="701" alt="image" src="https://github.com/user-attachments/assets/5885d9af-8819-443a-b47b-5332824b99a0" /># Fase 5 - Fundamentos de Programación.
+# Fase 5 - Fundamentos de Programación.
 
 ## Estudiante:
 Cristian Camilo García Rojas
