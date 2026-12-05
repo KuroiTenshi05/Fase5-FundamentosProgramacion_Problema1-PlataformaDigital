@@ -1,15 +1,15 @@
-# Fase 5 - Fundamentos de Programación
+# Fase 5 - Fundamentos de Programación.
 
-## Estudiante
+## Estudiante:
 Cristian Camilo García Rojas
 
-## Problema seleccionado
+## Problema seleccionado:
 Problema 1 - Plataforma Digital
 
-## Descripción
+## Descripción:
 Programa desarrollado en Python para clasificar el nivel de compromiso de los clientes de una plataforma digital a partir de la duración de sus sesiones y la cantidad de clics realizados.
 
-## Datos analizados
+## Datos analizados:
 La información utilizada para el desarrollo del programa corresponde a cinco clientes de una plataforma digital. Para cada cliente se registraron los siguientes datos:
 
 | Cliente | Duración de la sesión (segundos) | Número de clics |
@@ -23,12 +23,16 @@ La información utilizada para el desarrollo del programa corresponde a cinco cl
 Estos datos fueron utilizados para evaluar el nivel de compromiso de cada cliente según los criterios establecidos en el problema propuesto.
 
 
-## Tecnologías utilizadas
+## Tecnologías utilizadas:
 - Python
 - GitHub
 
-## Universidad
+## Universidad:
 Universidad Nacional Abierta y a Distancia (UNAD)
+Escuela De Ciencias Básicas, Tecnología e Ingeniería (ECBTI)
+
+## Programa:
+Ingeniería De Sistemas.
 
 ## Curso
 Fundamentos de Programación (213022_291)
