@@ -1,4 +1,5 @@
-# Fase 5 - Fundamentos de Programación | Problema 1 - Plataforma Digital.
+# Fase 5 - Fundamentos de Programación
+Problema 1 - Plataforma Digital.
 
 ## Estudiante:
 Cristian Camilo García Rojas
