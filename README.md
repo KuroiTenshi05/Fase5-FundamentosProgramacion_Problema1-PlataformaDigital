@@ -1,4 +1,5 @@
-# Fase 5 - Fundamentos de Programación.
+# Fase 5 - Fundamentos de Programación
+# Problema 1 - Plataforma Digital
 
 ## Estudiante:
 Cristian Camilo García Rojas
@@ -24,6 +25,15 @@ La información utilizada para el desarrollo del programa corresponde a cinco cl
 | Cliente 5 | 80 | 4 |
 
 Estos datos fueron utilizados para evaluar el nivel de compromiso de cada cliente según los criterios establecidos en el problema propuesto.
+
+## Resultados esperados:
+| Cliente | Nivel de compromiso |
+|----------|----------|
+| Cliente 1 | Alto |
+| Cliente 2 | Bajo |
+| Cliente 3 | Medio |
+| Cliente 4 | Alto |
+| Cliente 5 | Medio |
 
 
 ## Tecnologías utilizadas:
