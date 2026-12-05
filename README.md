@@ -10,11 +10,18 @@ Problema 1 - Plataforma Digital
 Programa desarrollado en Python para clasificar el nivel de compromiso de los clientes de una plataforma digital a partir de la duración de sus sesiones y la cantidad de clics realizados.
 
 ## Datos analizados
-- Cliente 1
-- Cliente 2
-- Cliente 3
-- Cliente 4
-- Cliente 5
+La información utilizada para el desarrollo del programa corresponde a cinco clientes de una plataforma digital. Para cada cliente se registraron los siguientes datos:
+
+| Cliente | Duración de la sesión (segundos) | Número de clics |
+|----------|----------|----------|
+| Cliente 1 | 250 | 12 |
+| Cliente 2 | 45 | 2 |
+| Cliente 3 | 120 | 6 |
+| Cliente 4 | 300 | 15 |
+| Cliente 5 | 80 | 4 |
+
+Estos datos fueron utilizados para evaluar el nivel de compromiso de cada cliente según los criterios establecidos en el problema propuesto.
+
 
 ## Tecnologías utilizadas
 - Python
